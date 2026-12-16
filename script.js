@@ -27,3 +27,5 @@ document.querySelector("#student-form").addEventListener("submit", (event) => {
 });
 
 renderStudents();
+
+document.querySelector("#count").textContent = "Total students: " + students.length;
