@@ -11,6 +11,8 @@ cd repo-rescue
 bash setup-mess.sh
 ```
 
+> **Windows:** run these commands in the VS Code terminal set to **Git Bash**. Typing `bash` in PowerShell can start a different shell (WSL) with an older Git.
+
 ## The four issues
 Each mission is a GitHub issue. Read it, then fix it in your clone.
 

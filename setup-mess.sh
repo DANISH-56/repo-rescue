@@ -16,7 +16,7 @@ NOTES
 }
 
 if [ "$1" = "--notes-only" ]; then
-  git restore notes.txt 2>/dev/null || true
+  git checkout -- notes.txt 2>/dev/null || true
   make_notes_mess
   echo "notes.txt is messy again."
   exit 0
@@ -32,7 +32,7 @@ if [ -n "$(git status --porcelain)" ]; then
   exit 1
 fi
 
-git switch main >/dev/null 2>&1 || git switch -c main
+git checkout main >/dev/null 2>&1 || git checkout -b main
 
 # Mission 1 mess: two commits made straight on main (never pushed)
 sed -i 's#<header>#<header>\n    <input id="search" placeholder="Search students">#' index.html
