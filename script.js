@@ -30,3 +30,8 @@ document.querySelector("#student-form").addEventListener("submit", (event) => {
 renderStudents();
 
 document.querySelector("#count").textContent = "Total students: " + students.length;
+
+// Search students by name
+function searchStudents(text) {
+  return students.filter((s) => s.name.toLowerCase().includes(text.toLowerCase()));
+}
