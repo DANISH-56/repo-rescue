@@ -1,4 +1,3 @@
-renderGrades(); // show grades
 // Student Management System: a tiny page, no server needed.
 const students = [
   { roll: "CS001", name: "Priya Sharma", email: "priya@college.edu" },
